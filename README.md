@@ -1,4 +1,4 @@
-![LuneInk 月墨 · 以月光为纸，以代码为墨](./moon.jpg)
+![LuneInk · 以月光为纸，以代码为墨](./moon.jpg)
 
 ### 作品选　<sub>Selected works</sub>
 
