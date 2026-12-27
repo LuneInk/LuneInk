@@ -1,14 +1,20 @@
-![LuneInk · 以月光为纸，以代码为墨](./moon.jpg)
+<img width="100%" src="./assets/odyssey.svg" alt="LuneInk — Lunar Odyssey · Writing code in moonlight.">
+
+<p align="center"><em>以月光为纸，以代码为墨。</em></p>
 
 ### 作品选　<sub>Selected works</sub>
 
 我喜欢给日常留一点空白。反复调试的游戏设置、成百上千份待整理的文件，都是我写工具的起点。
 
-**壹　[NeuralFrame](https://github.com/LuneInk/NeuralFrame)**　 · 　光影之间  
-给每款游戏留一套合适的配置。在 Windows 上管理神经渲染与帧生成组件，按游戏切换版本。
+[![NeuralFrame · 按游戏管理神经渲染与帧生成组件，随时切换版本。](./assets/frame.png)](https://github.com/LuneInk/NeuralFrame)
 
-**贰　[File Toolbox](https://github.com/LuneInk/file-toolbox)**　 · 　纸页之间  
-从一叠扫描件到一份可检索的文档。拆分页面、整理 PDF、批量改名，也能在本地识别文字。
+[![File Toolbox · 批量改名、整理 PDF，在本地识别扫描件里的文字。](./assets/files.png)](https://github.com/LuneInk/file-toolbox)
 
-**叁　[DSH MemOS Panel](https://github.com/LuneInk/dsh-memos-panel)**　 · 　记忆之间  
-为 MemOS 插件做的中文设置面板。把 35 项参数按用途分组，查默认值、改配置、测试连接都在一处。
+[![DSH MemOS Panel · 用中文配置 MemOS 插件，查看默认值、测试连接。](./assets/memory.png)](https://github.com/LuneInk/dsh-memos-panel)
+
+### 贡献星轨　<sub>Contribution trail</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuneInk/LuneInk/sky/night.svg">
+  <img width="100%" alt="贪吃蛇沿着过去一年的 GitHub 贡献格移动" src="https://raw.githubusercontent.com/LuneInk/LuneInk/sky/day.svg">
+</picture>
